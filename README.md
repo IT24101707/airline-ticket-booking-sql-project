@@ -58,6 +58,21 @@ country                     departure_datetime              seat_class          
 
 > Built and tested for **MySQL 8.0+** (uses `DATE_FORMAT`, `RANK()`, `DENSE_RANK()`, `LAG()`, `FIRST_VALUE()`, `LAST_VALUE()`).
 
+## ☁️ Cloud Deployment
+
+This project's database is hosted on **Aiven Cloud (MySQL)**, demonstrating cloud database deployment skills alongside SQL development.
+
+- **Platform**: Aiven.io (managed MySQL service)
+- **Connection**: MySQL Workbench via SSL-secured connection
+- **Deployment steps**:
+  1. Provisioned a free MySQL service on Aiven
+  2. Connected via MySQL Workbench (SSL required)
+  3. Executed `schema.sql` to create the database structure
+  4. Loaded `sample_data.sql` to populate realistic sample data
+  5. Ran `analysis_queries.sql` against the live cloud database
+
+This setup reflects real-world practice, where databases are hosted on managed cloud platforms rather than local machines.
+
 ## 🔍 Query Highlights
 
 The `analysis_queries.sql` file is organized into 4 sections:
